@@ -151,6 +151,129 @@ html[lang^="en"] .lang-switch.lang-en a { text-decoration: underline !important;
   margin-top: 8px !important;
 }
 
+/* Home: Frieda photo tiles are the first discovery point */
+.page-id-12 .bf-discovery {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 0 44px;
+}
+.page-id-12 .bf-discovery-head {
+  max-width: 760px;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+.page-id-12 .bf-discovery-kicker {
+  margin: 0 0 8px;
+  color: #777;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.page-id-12 .bf-discovery h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  line-height: 1.05;
+}
+.page-id-12 .bf-discovery-lead {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #555;
+  font-size: 1rem;
+}
+.page-id-12 .bf-discovery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.page-id-12 .bf-discovery-card {
+  position: relative;
+  min-height: 280px;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #e8e6e1;
+  color: #fff;
+  text-decoration: none;
+}
+.page-id-12 .bf-discovery-card::after {
+  position: absolute;
+  z-index: 1;
+  inset: 30% 0 0;
+  background: linear-gradient(180deg, transparent, rgb(0 0 0 / 68%));
+  content: "";
+  pointer-events: none;
+}
+.page-id-12 .bf-discovery-card img {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 350ms ease;
+}
+.page-id-12 .bf-discovery-card:hover img,
+.page-id-12 .bf-discovery-card:focus-visible img {
+  transform: scale(1.045);
+}
+.page-id-12 .bf-discovery-card:nth-child(1) img { object-position: 50% 70%; }
+.page-id-12 .bf-discovery-copy {
+  position: absolute;
+  z-index: 2;
+  right: 18px;
+  bottom: 18px;
+  left: 18px;
+}
+.page-id-12 .bf-discovery-card-kicker {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+.page-id-12 .bf-discovery-card h2 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.3rem, 2vw, 1.7rem);
+  line-height: 1.1;
+}
+.page-id-12 .bf-discovery-arrow {
+  position: absolute;
+  z-index: 3;
+  top: 14px;
+  right: 14px;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 90%);
+  color: #111;
+  font-size: 1.2rem;
+  transition: transform 180ms ease;
+}
+.page-id-12 .bf-discovery-card:hover .bf-discovery-arrow {
+  transform: translate(2px, -2px);
+}
+@media (max-width: 900px) {
+  .page-id-12 .bf-discovery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .page-id-12 .bf-discovery-card { min-height: 320px; }
+}
+@media (max-width: 520px) {
+  .page-id-12 .bf-discovery { padding: 18px 0 30px; }
+  .page-id-12 .bf-discovery-grid { gap: 10px; }
+  .page-id-12 .bf-discovery-card { min-height: 235px; border-radius: 14px; }
+  .page-id-12 .bf-discovery-copy { right: 12px; bottom: 12px; left: 12px; }
+  .page-id-12 .bf-discovery-card-kicker { font-size: 0.58rem; }
+  .page-id-12 .bf-discovery-card h2 { font-size: 1.15rem; }
+  .page-id-12 .bf-discovery-arrow { top: 10px; right: 10px; width: 32px; height: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-id-12 .bf-discovery-card img,
+  .page-id-12 .bf-discovery-arrow { transition: none; }
+}
+
 /* Andere Menü-Seiten: reduzierter oberer Abstand */
 .page-id-14 .content-area,
 .page-id-13 .content-area,
@@ -360,9 +483,299 @@ img.post-top-featured[src*="reisetasche-flug"] {
 		
 <div class="entry-content single-content">
 	
+<section class="bf-discovery" aria-labelledby="bf-discovery-title">
+  <header class="bf-discovery-head">
+    <p class="bf-discovery-kicker">🐾 Tried by Frieda. Trusted by you.</p>
+    <h1 id="bf-discovery-title">Von Frieda getestet.</h1>
+    <p class="bf-discovery-lead">Echte Favoriten für Pudel &amp; Pudelmix – entdeckt von Frieda und für deinen Hundealltag sortiert.</p>
+  </header>
+  <div class="bf-discovery-grid" aria-label="Alle Fotos mit Frieda">
+    <a class="bf-discovery-card" href="/category/unterwegs/">
+      <img src="/wp-content/uploads/2026/06/image9-scaled.jpeg" alt="Frieda unterwegs in den Bergen – ihre Outdoor-Favoriten" fetchpriority="high" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Ab nach draußen</span>
+        <h2>Unterwegs</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/ernaehrung/">
+      <img src="/wp-content/uploads/2026/06/frieda-closeup.jpeg" alt="Frieda schaut neugierig in die Kamera – bereit für den nächsten Snack" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Snacktime approved</span>
+        <h2>Ernährung &amp; Snacks</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/frieda-playtime.jpeg" alt="Frieda mit Sonnenbrille – bereit für Spiel, Spaß und Komfort" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Main character energy</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/pflege/">
+      <img src="/wp-content/uploads/2026/06/image6-scaled.jpeg" alt="Frieda auf dem Teppich – ein besonderer Wohlfühlmoment" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Soft life für Locken</span>
+        <h2>Pflege &amp; Wohlfühlen</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/besondere-ereignisse/">
+      <img src="/wp-content/uploads/2026/06/Frieda-birthday-edited-scaled.jpeg" alt="Frieda feiert Geburtstag – Ideen für besondere Momente" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Für die großen Wow-Momente</span>
+        <h2>Besondere Momente</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/leinen-halsbaender/">
+      <img src="/wp-content/uploads/2026/06/image0-1.jpeg" alt="Frieda mit Leine in der Stadt – Halsbänder und Leinen im Alltag" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Ready für die nächste Runde</span>
+        <h2>Leinen &amp; Halsbänder</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/frieda-terrasse.jpg" alt="Frieda entspannt auf der Terrasse" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Sonnenplatz gefunden</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/unterwegs/">
+      <img src="/wp-content/uploads/2026/06/frieda-im-auto.jpg" alt="Frieda sicher im Auto unterwegs" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Ready für den Roadtrip</span>
+        <h2>Unterwegs</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/frieda-wohnzimmer.jpg" alt="Frieda entspannt im Wohnzimmer" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Home sweet home</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/leinen-halsbaender/">
+      <img src="/wp-content/uploads/2026/06/annyx-geschirr-768x1024.jpeg" alt="Frieda mit ihrem Annyx-Geschirr" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Gut angezogen unterwegs</span>
+        <h2>Leinen &amp; Halsbänder</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/box-welpe-768x1365.jpg" alt="Frieda kuschelt sich in ihr gemütliches Nest" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Kuschelmodus an</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/leinen-halsbaender/">
+      <img src="/wp-content/uploads/2026/06/halsband_walker-768x1024.jpeg" alt="Frieda draußen mit Halsband und Leine" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Kleine Runde, große Freude</span>
+        <h2>Leinen &amp; Halsbänder</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/frieda-kuschelsofa.jpeg" alt="Frieda macht es sich auf dem Sofa gemütlich" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Sofa gehört jetzt mir</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/frieda-kuscheldecke.jpeg" alt="Frieda eingerollt auf ihrer Decke" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Decken-Day</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/frieda-fensterplatz.jpeg" alt="Frieda genießt ihren Platz am Fenster" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Fensterplatz mit Aussicht</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/image5-768x1365.jpeg" alt="Frieda entspannt in ihrem flauschigen Hundebett" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Soft life, jeden Tag</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/frieda-entspannte-auszeit.jpeg" alt="Frieda ruht auf einer weichen Decke" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Bitte nicht stören</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/besondere-ereignisse/">
+      <img src="/wp-content/uploads/2026/06/frieda-weihnachtszeit.jpeg" alt="Frieda in der Weihnachtszeit" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Cozy season</span>
+        <h2>Besondere Ereignisse</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/unterwegs/">
+      <img src="/wp-content/uploads/2026/06/frieda-alpenwiese.jpeg" alt="Frieda auf einer Bergwiese in den Alpen" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Bergluft &amp; Abenteuer</span>
+        <h2>Unterwegs</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/unterwegs/">
+      <img src="/wp-content/uploads/2026/06/frieda-krokuswiese.jpeg" alt="Frieda zwischen blühenden Krokussen" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Frühlingsrunde</span>
+        <h2>Unterwegs</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/frieda-zuhause.jpeg" alt="Frieda auf dem Holzboden zu Hause" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Zuhause auf leisen Pfoten</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/unterwegs/">
+      <img src="/wp-content/uploads/2026/06/frieda-am-rhein.jpeg" alt="Frieda unterwegs auf dem Weg am Rhein in Oberkassel" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Rheinluft in Oberkassel</span>
+        <h2>Unterwegs</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/frieda-in-der-box.jpeg" alt="Frieda in ihrer sicheren Hundebox" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Sicher &amp; geborgen</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/unterwegs/">
+      <img src="/wp-content/uploads/2026/06/rabbitgoo-Hundegeschirr-768x1024.jpeg" alt="Frieda trägt ihr Geschirr beim Ausflug in die Berge" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Alpenabenteuer im Geschirr</span>
+        <h2>Unterwegs</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/pflege/">
+      <img src="/wp-content/uploads/2026/06/rasierer-768x1365.jpg" alt="Frieda beim Friseurtermin mit einem Hundefreund" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Lockenpflege &amp; Wellness</span>
+        <h2>Pflege &amp; Wohlfühlen</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/unterwegs/">
+      <img src="/wp-content/uploads/2026/06/Rudelkonig-Sicherheitsgurt-768x1024.jpeg" alt="Frieda gesichert im Auto mit dem Sicherheitsgurt" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Sicher im Auto</span>
+        <h2>Unterwegs</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/ernaehrung/">
+      <img src="/wp-content/uploads/2026/06/schleckmatte-768x1365.jpg" alt="Frieda beim Schlecken und Snacken" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Lecker beschäftigt</span>
+        <h2>Ernährung &amp; Snacks</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/schnuffelteppich-768x432.jpg" alt="Frieda auf Entdeckungstour mit dem Schnüffelteppich" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Nase im Einsatz</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/spielzeug-komfort/">
+      <img src="/wp-content/uploads/2026/06/seile-1024x531.jpg" alt="Frieda entspannt neben ihrem Spielzeug" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Spielpause mit Lieblingszeug</span>
+        <h2>Spielzeug &amp; Komfort</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/pflege/">
+      <img src="/wp-content/uploads/2026/06/shampoo-768x1024.png" alt="Frieda bei der Fellpflege" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Waschstraßen-Moment</span>
+        <h2>Pflege &amp; Wohlfühlen</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/unterwegs/">
+      <img src="/wp-content/uploads/2026/06/frieda-am-flughafen.jpeg" alt="Frieda reist entspannt in ihrer Tragetasche" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Boarding mit Frieda</span>
+        <h2>Unterwegs</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/pflege/">
+      <img src="/wp-content/uploads/2026/06/tuch_frieda-768x1024.jpeg" alt="Frieda mit ihrem Halstuch im Grünen" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Mit Halstuch &amp; Haltung</span>
+        <h2>Pflege &amp; Wohlfühlen</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/unterwegs/">
+      <img src="/wp-content/uploads/2026/06/wanderrucksack_cropped-768x615.jpg" alt="Frieda unterwegs im Hunderucksack" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Immer mit dabei</span>
+        <h2>Unterwegs</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/besondere-ereignisse/">
+      <img src="/wp-content/uploads/2026/06/Weihnachtskarte_2025_vF-768x1005.jpeg" alt="Frieda auf einem Weihnachtsfoto mit ihren Menschen" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Kleine Weihnachtsgrüße</span>
+        <h2>Besondere Ereignisse</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="bf-discovery-card" href="/category/leinen-halsbaender/">
+      <img src="/wp-content/uploads/2026/06/william_walker_leine-768x1024.jpg" alt="Frieda mit Leine auf dem Spaziergang" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy">
+        <span class="bf-discovery-card-kicker">Mit Leine zum Glück</span>
+        <h2>Leinen &amp; Halsbänder</h2>
+      </span>
+      <span class="bf-discovery-arrow" aria-hidden="true">↗</span>
+    </a>
+  </div>
+</section>
+
 <div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-1fe5c067 wp-block-columns-is-layout-flex" style="padding-top:0px;padding-bottom:48px">
 <div class="wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:55%">
-<h1 class="wp-block-heading" style="margin-top:0px;margin-bottom:1.5rem;font-size:clamp(2.4rem,5vw,3.8rem);font-style:italic;font-weight:300;line-height:1.1">Von Frieda getestet.</h1>
+<h2 class="wp-block-heading" style="margin-top:0px;margin-bottom:1.5rem;font-size:clamp(2.4rem,5vw,3.8rem);font-style:italic;font-weight:300;line-height:1.1">Echte Tests. Echte Meinung.</h2>
 
 
 
