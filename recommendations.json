@@ -12,7 +12,8 @@
     "image": "/wp-content/uploads/2026/06/alphazoo_pfotenpflege.jpg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 210,
@@ -27,7 +28,8 @@
     "image": "/wp-content/uploads/2026/06/71Jk6Ogad6L._AC_SL1500_-768x378.jpg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 523,
@@ -39,7 +41,8 @@
     "image": "/wp-content/uploads/2026/06/annyx-geschirr-768x1024.jpeg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": null
+    "puppySuitable": null,
+    "adultSuitable": null
   },
   {
     "id": 425,
@@ -54,7 +57,8 @@
     "image": "/wp-content/uploads/2026/06/schnuffelteppich-768x432.jpg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 42,
@@ -69,7 +73,8 @@
     "image": "/wp-content/uploads/2026/06/6181aTlg8vL._AC_SL1500_-768x971.jpg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 207,
@@ -84,7 +89,8 @@
     "image": "/wp-content/uploads/2026/06/schleckmatte-768x1365.jpg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 485,
@@ -99,7 +105,8 @@
     "image": "/wp-content/uploads/2026/06/dokas-huehnerbrust-768x1119.jpg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 33,
@@ -111,7 +118,8 @@
     "image": "/wp-content/uploads/2026/06/71KHojm2Q9L._AC_SL1500_-768x879.jpg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 38,
@@ -126,7 +134,8 @@
     "image": "/wp-content/uploads/2026/06/518Vb-Ot9iL._AC_SL1500_.jpg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 479,
@@ -141,7 +150,8 @@
     "image": "/wp-content/uploads/2026/06/seile-768x398.jpg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 43,
@@ -156,7 +166,8 @@
     "image": "/wp-content/uploads/2026/06/719D6VSoveL._AC_SL1500_-768x621.jpg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 213,
@@ -171,7 +182,8 @@
     "image": "/wp-content/uploads/2026/06/shampoo-768x1024.png",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 35,
@@ -186,7 +198,8 @@
     "image": "/wp-content/uploads/2026/06/51oTL0VaRlL._AC_SL1002_-768x696.jpg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 211,
@@ -201,7 +214,8 @@
     "image": "/wp-content/uploads/2026/06/reisetasche-flug.jpeg",
     "priceBand": "ueber-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 102,
@@ -216,7 +230,8 @@
     "image": "/wp-content/uploads/2026/06/rasierer-768x1365.jpg",
     "priceBand": "ueber-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 206,
@@ -230,7 +245,8 @@
     ],
     "image": "/wp-content/uploads/2026/06/616UIXeYlbL._AC_SL1500_-768x1186.jpg",
     "priceBand": null,
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 214,
@@ -245,7 +261,8 @@
     "image": "/wp-content/uploads/2026/06/box-welpe-768x1365.jpg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 32,
@@ -260,7 +277,8 @@
     "image": "/wp-content/uploads/2026/06/61uIhXpLS3L._AC_SL1500_-768x681.jpg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 44,
@@ -275,7 +293,8 @@
     "image": "/wp-content/uploads/2026/06/61cWKjJt1uL._SL1500_-768x768.jpg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 250,
@@ -289,7 +308,8 @@
     ],
     "image": "/wp-content/uploads/2026/06/Weihnachtskarte_2025_vF-768x1005.jpeg",
     "priceBand": null,
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 208,
@@ -304,7 +324,8 @@
     "image": "/wp-content/uploads/2026/06/bachblueten-768x754.jpg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 465,
@@ -318,7 +339,8 @@
     ],
     "image": "/wp-content/uploads/2026/06/tuch_frieda-768x1024.jpeg",
     "priceBand": null,
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 37,
@@ -333,7 +355,8 @@
     "image": "/wp-content/uploads/2026/06/71hKn4uQ5RL._AC_SL1500_-768x664.jpg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": false
+    "puppySuitable": false,
+    "adultSuitable": true
   },
   {
     "id": 31,
@@ -348,7 +371,8 @@
     "image": "/wp-content/uploads/2026/06/81pmztVbkuL._AC_SL1500_-768x643.jpg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 30,
@@ -363,7 +387,8 @@
     "image": "/wp-content/uploads/2026/06/pets-deli-bottom-crop-768x529.jpg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 47,
@@ -378,7 +403,8 @@
     "image": "/wp-content/uploads/2026/06/wanderrucksack_cropped-768x615.jpg",
     "priceBand": "ueber-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 209,
@@ -393,7 +419,8 @@
     "image": "/wp-content/uploads/2026/06/rabbitgoo_rotated-768x1024.jpg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": false
+    "puppySuitable": false,
+    "adultSuitable": true
   },
   {
     "id": 48,
@@ -408,7 +435,8 @@
     "image": "/wp-content/uploads/2026/06/Rudelkonig-Sicherheitsgurt-768x1024.jpeg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": false
+    "puppySuitable": false,
+    "adultSuitable": true
   },
   {
     "id": 45,
@@ -423,7 +451,8 @@
     "image": "/wp-content/uploads/2026/06/91vAfas98HL._AC_SL1500_-768x768.jpg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 215,
@@ -438,7 +467,8 @@
     "image": "/wp-content/uploads/2026/06/51i3gNW6GWL._AC_SL1500_-768x326.jpg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 39,
@@ -453,7 +483,8 @@
     "image": "/wp-content/uploads/2026/06/Frieda-birthday-1-768x1024.jpeg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 36,
@@ -468,7 +499,8 @@
     "image": "/wp-content/uploads/2026/06/71LUlWXFDML._AC_SL1500_-768x555.jpg",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 212,
@@ -483,7 +515,8 @@
     "image": "/wp-content/uploads/2026/06/Trixie-Poker-Box-2-768x1665.png",
     "priceBand": "unter-20",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": false
+    "puppySuitable": false,
+    "adultSuitable": true
   },
   {
     "id": 40,
@@ -498,7 +531,8 @@
     "image": "/wp-content/uploads/2026/06/81J8AU1ggplusL._AC_SL1500_-768x641.jpg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": false
+    "puppySuitable": false,
+    "adultSuitable": true
   },
   {
     "id": 417,
@@ -513,7 +547,8 @@
     "image": "/wp-content/uploads/2026/06/image5-768x1365.jpeg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 41,
@@ -525,7 +560,8 @@
     "image": "/wp-content/uploads/2026/06/image5-768x1365.jpeg",
     "priceBand": "20-50",
     "priceCheckedAt": "2026-12-04",
-    "puppySuitable": true
+    "puppySuitable": true,
+    "adultSuitable": true
   },
   {
     "id": 297,
@@ -539,6 +575,7 @@
     ],
     "image": "/wp-content/uploads/2026/06/william_walker_leine-768x1024.jpg",
     "priceBand": null,
-    "puppySuitable": false
+    "puppySuitable": false,
+    "adultSuitable": true
   }
 ]

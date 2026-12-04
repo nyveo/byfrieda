@@ -159,15 +159,17 @@ html[lang^="en"] .lang-switch.lang-en a { text-decoration: underline !important;
   padding: 20px 24px 44px;
 }
 .page-id-12 .bf-discovery-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
+  columns: 2;
+  column-gap: 16px;
+  font-size: 0;
 }
 .page-id-12 .bf-discovery-card {
-  display: block;
+  display: inline-block;
   position: relative;
-  width: 100%;
-  align-self: start;
+  width: calc(50% - 8px);
+  margin: 0 8px 16px 0;
+  vertical-align: top;
+  break-inside: avoid;
   overflow: hidden;
   border-radius: 18px;
   background: #fff;
@@ -177,13 +179,13 @@ html[lang^="en"] .lang-switch.lang-en a { text-decoration: underline !important;
   transition: transform 220ms ease, box-shadow 220ms ease;
 }
 .page-id-12 .bf-discovery-card--frieda {
-  grid-column: span 2;
+  width: 100%;
+  margin-right: 0;
 }
 .page-id-12 .bf-discovery-card img {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1;
   object-fit: contain;
   transition: transform 300ms ease;
 }
@@ -231,8 +233,8 @@ html[lang^="en"] .lang-switch.lang-en a { text-decoration: underline !important;
 }
 @media (max-width: 650px) {
   .page-id-12 .bf-discovery { padding: 14px 14px 30px; }
-  .page-id-12 .bf-discovery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .page-id-12 .bf-discovery-card { border-radius: 14px; }
+  .page-id-12 .bf-discovery-grid { columns: 1; }
+  .page-id-12 .bf-discovery-card { margin-bottom: 10px; border-radius: 14px; }
   .page-id-12 .bf-discovery-copy { padding: 10px 11px 12px; }
   .page-id-12 .bf-discovery-card h2 { font-size: 0.85rem; }
 }
@@ -556,8 +558,8 @@ img.post-top-featured[src*="reisetasche-flug"] {
 /*# sourceURL=core-block-supports-inline-css */
 </style>
 
-<link rel="stylesheet" href="/wp-content/byfrieda-giftfinder.css?ver=2">
-<script src="/wp-content/byfrieda-giftfinder.js?ver=2" defer></script>
+<link rel="stylesheet" href="/wp-content/byfrieda-giftfinder.css?ver=3">
+<script src="/wp-content/byfrieda-giftfinder.js?ver=3" defer></script>
 </head>
 
 <body class="home wp-singular page-template-default page page-id-12 wp-custom-logo wp-embed-responsive wp-theme-kadence footer-on-bottom hide-focus-outline link-style-standard content-title-style-above content-width-normal content-style-boxed content-vertical-padding-show non-transparent-header mobile-non-transparent-header">
@@ -673,13 +675,22 @@ img.post-top-featured[src*="reisetasche-flug"] {
 <section class="gf-wrap" id="gf-finder" aria-labelledby="gf-title" hidden>
   <h1 class="gf-heading" id="gf-title">Finde eine Geschenkidee</h1>
   <div class="gf-budget">
-    <div class="gf-budget-label">
-      <label for="gf-budget">Dein Budget</label>
-      <output id="gf-budget-value" for="gf-budget">Alle Preisgruppen</output>
-    </div>
-    <input id="gf-budget" type="range" min="0" max="2" step="1" value="2" aria-valuetext="Alle Preisgruppen">
-    <label class="gf-puppy"><input id="gf-puppy" type="checkbox"> Für Welpen unter 6 Monaten</label>
-    <p class="gf-note">Die Preisgruppen dienen nur zur Orientierung. Bitte prüfe den aktuellen Preis beim Anbieter. Produkte ohne passende Preis- oder Welpenzuordnung erscheinen nur ohne den jeweiligen Filter.</p>
+    <fieldset class="gf-options">
+      <legend>Dein Budget</legend>
+      <div class="gf-buttons">
+        <button type="button" class="gf-button" data-budget="0" aria-pressed="false">Unter 20 €</button>
+        <button type="button" class="gf-button" data-budget="1" aria-pressed="false">Bis 50 €</button>
+        <button type="button" class="gf-button" data-budget="2" aria-pressed="true">Alle Preise</button>
+      </div>
+    </fieldset>
+    <fieldset class="gf-options">
+      <legend>Für wen?</legend>
+      <div class="gf-buttons">
+        <button type="button" class="gf-button" data-age="puppy" aria-pressed="false">Welpe</button>
+        <button type="button" class="gf-button" data-age="adult" aria-pressed="false">Adult</button>
+      </div>
+    </fieldset>
+    <p class="gf-note">Die Preisgruppen dienen nur zur Orientierung. Bitte prüfe Preis und Eignung beim Anbieter. Produkte ohne passende Preis- oder Alterszuordnung erscheinen nur ohne den jeweiligen Filter.</p>
     <p class="gf-status" id="gf-status" role="status">Geschenkideen werden geladen …</p>
   </div>
   <div class="gf-actions"><a class="gf-reset" href="/">Alle Produkte anzeigen</a></div>
@@ -695,6 +706,14 @@ img.post-top-featured[src*="reisetasche-flug"] {
       <img src="/wp-content/uploads/2026/06/frieda-in-der-box.jpeg" alt="Frieda in ihrer faltbaren lionto Hundebox" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>lionto Faltbare Hundebox</h2></span>
     </a>
+    <a class="bf-discovery-card" href="/alphazoo-big-paw-ty-pfotenstick-pfotenpflege-gegen-kalte-streusalz/">
+      <img src="/wp-content/uploads/2026/06/alphazoo_pfotenpflege.jpg" alt="alphazoo Big Paw-ty Pfotenstick – Pfotenpflege gegen Kälte &amp; Streusalz" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy"><h2>alphazoo Big Paw-ty Pfotenstick – Pfotenpflege gegen Kälte &amp; Streusalz</h2></span>
+    </a>
+    <a class="bf-discovery-card" href="/amazon-basics-kotbeutel/">
+      <img src="/wp-content/uploads/2026/06/71Jk6Ogad6L._AC_SL1500_-768x378.jpg" alt="Amazon Basics Kotbeutel – Mit Spender und Leinen-Clip" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy"><h2>Amazon Basics Kotbeutel – Mit Spender und Leinen-Clip</h2></span>
+    </a>
     <a class="bf-discovery-card bf-discovery-card--frieda" href="/coomazy-schleckmatte/">
       <img src="/wp-content/uploads/2026/06/schleckmatte-768x1365.jpg" alt="Frieda nutzt die Coomazy-Schleckmatte" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Coomazy Schleckmatte</h2></span>
@@ -706,6 +725,14 @@ img.post-top-featured[src*="reisetasche-flug"] {
     <a class="bf-discovery-card bf-discovery-card--frieda" href="/suoxu-geburtstags-bandana-set/">
       <img src="/wp-content/uploads/2026/06/Frieda-birthday-edited-scaled.jpeg" alt="Frieda mit Geburtstags-Bandana" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>SUOXU Geburtstags-Bandana</h2></span>
+    </a>
+    <a class="bf-discovery-card" href="/dshzhm-intelligenzspielzeug-level-3/">
+      <img src="/wp-content/uploads/2026/06/71KHojm2Q9L._AC_SL1500_-768x879.jpg" alt="DSHZHM Intelligenzspielzeug Level 3" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy"><h2>DSHZHM Intelligenzspielzeug Level 3</h2></span>
+    </a>
+    <a class="bf-discovery-card" href="/emwel-hundetrinkflasche-550ml/">
+      <img src="/wp-content/uploads/2026/06/518Vb-Ot9iL._AC_SL1500_.jpg" alt="Emwel Hundetrinkflasche 550ml" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy"><h2>Emwel Hundetrinkflasche 550ml</h2></span>
     </a>
     <a class="bf-discovery-card bf-discovery-card--frieda" href="/wahre-tierliebe-fluffy-wolke-hundebett/">
       <img src="/wp-content/uploads/2026/06/image5-768x1365.jpeg" alt="Frieda entspannt im Fluffy-Wolke-Hundebett" loading="lazy" decoding="async">
@@ -743,14 +770,6 @@ img.post-top-featured[src*="reisetasche-flug"] {
       <img src="/wp-content/uploads/2026/06/wanderrucksack_cropped-768x615.jpg" alt="Frieda unterwegs im Petsfit Hunderucksack" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Petsfit Falt-Rucksack</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/alphazoo-big-paw-ty-pfotenstick-pfotenpflege-gegen-kalte-streusalz/">
-      <img src="/wp-content/uploads/2026/06/alphazoo_pfotenpflege.jpg" alt="alphazoo Big Paw-ty Pfotenstick – Pfotenpflege gegen Kälte &amp; Streusalz" loading="lazy" decoding="async">
-      <span class="bf-discovery-copy"><h2>alphazoo Big Paw-ty Pfotenstick – Pfotenpflege gegen Kälte &amp; Streusalz</h2></span>
-    </a>
-    <a class="bf-discovery-card" href="/amazon-basics-kotbeutel/">
-      <img src="/wp-content/uploads/2026/06/71Jk6Ogad6L._AC_SL1500_-768x378.jpg" alt="Amazon Basics Kotbeutel – Mit Spender und Leinen-Clip" loading="lazy" decoding="async">
-      <span class="bf-discovery-copy"><h2>Amazon Basics Kotbeutel – Mit Spender und Leinen-Clip</h2></span>
-    </a>
     <a class="bf-discovery-card bf-discovery-card--frieda" href="/anny-x-fun-brustgeschirr-ergonomisch-rueckenschonend-groesse-xs/">
       <img src="/wp-content/uploads/2026/06/annyx-geschirr-768x1024.jpeg" alt="Frieda trägt das anny-x Fun Brustgeschirr" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>anny-x Fun Brustgeschirr – Ergonomisch &amp; rückenschonend (Größe XS)</h2></span>
@@ -758,14 +777,6 @@ img.post-top-featured[src*="reisetasche-flug"] {
     <a class="bf-discovery-card" href="/candure-krallenschere-mit-sicherheitsstopp/">
       <img src="/wp-content/uploads/2026/06/6181aTlg8vL._AC_SL1500_-768x971.jpg" alt="Candure Krallenschere mit Sicherheitsstopp" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Candure Krallenschere mit Sicherheitsstopp</h2></span>
-    </a>
-    <a class="bf-discovery-card" href="/dshzhm-intelligenzspielzeug-level-3/">
-      <img src="/wp-content/uploads/2026/06/71KHojm2Q9L._AC_SL1500_-768x879.jpg" alt="DSHZHM Intelligenzspielzeug Level 3" loading="lazy" decoding="async">
-      <span class="bf-discovery-copy"><h2>DSHZHM Intelligenzspielzeug Level 3</h2></span>
-    </a>
-    <a class="bf-discovery-card" href="/emwel-hundetrinkflasche-550ml/">
-      <img src="/wp-content/uploads/2026/06/518Vb-Ot9iL._AC_SL1500_.jpg" alt="Emwel Hundetrinkflasche 550ml" loading="lazy" decoding="async">
-      <span class="bf-discovery-copy"><h2>Emwel Hundetrinkflasche 550ml</h2></span>
     </a>
     <a class="bf-discovery-card" href="/gemek-professionelles-schererset-4-teilig/">
       <img src="/wp-content/uploads/2026/06/719D6VSoveL._AC_SL1500_-768x621.jpg" alt="GEMEK Professionelles Schererset 4-teilig" loading="lazy" decoding="async">

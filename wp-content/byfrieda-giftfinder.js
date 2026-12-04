@@ -3,20 +3,17 @@
 
   var intro = document.querySelector('.bf-home-intro');
   var finder = document.getElementById('gf-finder');
-  var slider = document.getElementById('gf-budget');
-  var puppy = document.getElementById('gf-puppy');
-  var output = document.getElementById('gf-budget-value');
+  var budgetButtons = Array.from(finder.querySelectorAll('[data-budget]'));
+  var ageButtons = Array.from(finder.querySelectorAll('[data-age]'));
+  var controls = budgetButtons.concat(ageButtons);
   var status = document.getElementById('gf-status');
   var cards = Array.from(document.querySelectorAll('.bf-discovery-card'));
-  var labels = ['Bis 20 €', 'Bis 50 €', 'Alle Preisgruppen'];
+  var level = 2;
+  var selectedAges = new Set();
   var products = null;
   var loading = null;
 
   function update() {
-    var level = Number(slider.value);
-    slider.style.setProperty('--gf-progress', (level * 50) + '%');
-    output.textContent = labels[level];
-    slider.setAttribute('aria-valuetext', labels[level]);
     if (!products) return;
 
     var count = 0;
@@ -25,8 +22,10 @@
       var priceMatches = level === 2 ||
         product.priceBand === 'unter-20' ||
         (level === 1 && product.priceBand === '20-50');
-      var puppyMatches = !puppy.checked || product.puppySuitable === true;
-      card.hidden = !priceMatches || !puppyMatches;
+      var ageMatches = selectedAges.size === 0 ||
+        (selectedAges.has('puppy') && product.puppySuitable === true) ||
+        (selectedAges.has('adult') && product.adultSuitable === true);
+      card.hidden = !priceMatches || !ageMatches;
       if (!card.hidden) count++;
     });
     status.textContent = count ?
@@ -36,10 +35,9 @@
 
   function loadProducts() {
     if (products || loading) return;
-    slider.disabled = true;
-    puppy.disabled = true;
+    controls.forEach(function (button) { button.disabled = true; });
     status.textContent = 'Geschenkideen werden geladen …';
-    loading = fetch('/recommendations.json')
+    loading = fetch('/recommendations.json?ver=3')
       .then(function (response) {
         if (!response.ok) throw new Error('HTTP ' + response.status);
         return response.json();
@@ -50,7 +48,8 @@
         data.forEach(function (product) {
           if (!product.link ||
               ![null, 'unter-20', '20-50', 'ueber-50'].includes(product.priceBand) ||
-              ![null, true, false].includes(product.puppySuitable)) {
+              ![null, true, false].includes(product.puppySuitable) ||
+              ![null, true, false].includes(product.adultSuitable)) {
             throw new Error('Ungültige Produktzuordnung');
           }
           var path = new URL(product.link).pathname;
@@ -61,8 +60,7 @@
           throw new Error('Produktzuordnung fehlt');
         }
         products = byPath;
-        slider.disabled = false;
-        puppy.disabled = false;
+        controls.forEach(function (button) { button.disabled = false; });
         update();
       })
       .catch(function (error) {
@@ -80,14 +78,34 @@
       update();
       loadProducts();
     } else {
-      slider.value = '2';
-      puppy.checked = false;
+      level = 2;
+      selectedAges.clear();
+      budgetButtons.forEach(function (button) {
+        button.setAttribute('aria-pressed', String(button.dataset.budget === '2'));
+      });
+      ageButtons.forEach(function (button) { button.setAttribute('aria-pressed', 'false'); });
       cards.forEach(function (card) { card.hidden = false; });
     }
   }
 
-  slider.addEventListener('input', update);
-  puppy.addEventListener('change', update);
+  budgetButtons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      level = Number(button.dataset.budget);
+      budgetButtons.forEach(function (option) {
+        option.setAttribute('aria-pressed', String(option === button));
+      });
+      update();
+    });
+  });
+  ageButtons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      var age = button.dataset.age;
+      if (selectedAges.has(age)) selectedAges.delete(age);
+      else selectedAges.add(age);
+      button.setAttribute('aria-pressed', String(selectedAges.has(age)));
+      update();
+    });
+  });
   document.addEventListener('click', function (event) {
     var link = event.target.closest('a');
     if (!link || link.origin !== location.origin ||
