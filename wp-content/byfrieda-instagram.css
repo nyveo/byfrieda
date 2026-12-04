@@ -1,0 +1,52 @@
+.bf-instagram {
+  margin: 56px auto 16px;
+}
+
+.bf-instagram h2 {
+  margin: 0 0 20px;
+  text-align: center;
+}
+
+.bf-instagram-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+}
+
+.bf-instagram-grid a {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.bf-instagram-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.bf-instagram-grid a:focus-visible,
+.bf-instagram-more:focus-visible {
+  outline: 3px solid #8c7a5a;
+  outline-offset: 3px;
+}
+
+.bf-instagram-more-wrap {
+  margin: 20px 0 0;
+  text-align: center;
+}
+
+.bf-instagram-more {
+  display: inline-block;
+  padding: 11px 20px;
+  border: 1px solid #d7c9ae;
+  border-radius: 999px;
+  color: #20252b;
+  text-decoration: none;
+}
+
+.bf-instagram-more:hover {
+  background: #f4f1e9;
+}

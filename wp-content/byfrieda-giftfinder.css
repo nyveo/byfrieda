@@ -1,0 +1,73 @@
+.gf-wrap {
+  max-width: 1000px;
+  margin: 16px auto 28px;
+  color: #20252b;
+}
+
+.gf-heading {
+  margin: 0 0 12px;
+  text-align: center;
+}
+
+.gf-budget {
+  max-width: 620px;
+  margin: 0 auto 36px;
+  padding: 24px;
+  border-radius: 20px;
+  background: #f4f1e9;
+}
+
+.gf-budget-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-weight: 700;
+}
+
+.gf-budget input[type="range"] {
+  width: 100%;
+  margin: 18px 0 4px;
+  accent-color: #20252b;
+  cursor: pointer;
+}
+
+.gf-budget input:focus-visible,
+.gf-reset:focus-visible {
+  outline: 3px solid #8c7a5a;
+  outline-offset: 4px;
+}
+
+.gf-note {
+  margin: 12px 0 0;
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.gf-status {
+  margin: 16px 0 8px;
+  color: #555;
+}
+
+.gf-puppy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  font-weight: 700;
+}
+
+.gf-puppy input {
+  width: 20px;
+  height: 20px;
+  accent-color: #20252b;
+}
+
+.gf-reset {
+  color: #20252b;
+  text-decoration: underline;
+}
+
+.page-id-12 .bf-discovery-card[hidden] {
+  display: none !important;
+}

@@ -1,0 +1,102 @@
+body.single .post-thumbnail.article-post-thumbnail {
+  display: flex;
+  height: auto;
+  margin: 0 auto 24px;
+  overflow: hidden;
+  padding-bottom: 0 !important;
+  align-items: center;
+  justify-content: center;
+  background: #f5f3ee;
+}
+
+body.single .post-thumbnail.article-post-thumbnail .post-thumbnail-inner {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: auto;
+  padding: 0 !important;
+  align-items: center;
+  justify-content: center;
+}
+
+body.single .post-thumbnail.article-post-thumbnail .post-top-featured {
+  position: static !important;
+  inset: auto !important;
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100%;
+  max-height: none;
+  object-fit: contain !important;
+  object-position: center;
+}
+
+body.single .site-main .content-wrap > .post-thumbnail.article-post-thumbnail {
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  body.single .content-container.site-container {
+    max-width: 1200px;
+  }
+
+  body.single .site-main > .content-wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 28px;
+    align-items: start;
+  }
+
+  body.single .content-wrap > .article-post-thumbnail {
+    width: 100%;
+    margin: 0;
+  }
+
+  body.single .content-wrap > .single-entry {
+    min-width: 0;
+  }
+
+  body.single .content-wrap > :not(.article-post-thumbnail):not(.single-entry) {
+    grid-column: 1 / -1;
+  }
+}
+
+body.single .single-entry .entry-content :is(
+  a[href^="https://www.amazon.de/"],
+  a[href^="https://amzn.to/"],
+  a[href^="https://www.etsy.com/"],
+  a[href^="https://www.next.de/"],
+  a[href^="https://www.williamwalker.de/"]
+) {
+  display: inline-flex !important;
+  box-sizing: border-box;
+  max-width: 100%;
+  min-height: 52px;
+  padding: 14px 22px !important;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #1a1a1a !important;
+  border-radius: 999px !important;
+  background: #1a1a1a !important;
+  box-shadow: 0 8px 22px rgb(20 24 28 / 18%);
+  color: #fff !important;
+  font-size: 0.95rem !important;
+  font-weight: 650 !important;
+  letter-spacing: 0.02em !important;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none !important;
+  text-transform: none !important;
+}
+
+body.single .single-entry .entry-content :is(
+  a[href^="https://www.amazon.de/"],
+  a[href^="https://amzn.to/"],
+  a[href^="https://www.etsy.com/"],
+  a[href^="https://www.next.de/"],
+  a[href^="https://www.williamwalker.de/"]
+):focus-visible {
+  outline: 3px solid #7d927e;
+  outline-offset: 3px;
+}

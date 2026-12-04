@@ -13,7 +13,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <title>Rudelkönig Hunde-Sicherheitsgurt – by Frieda</title>
 <meta name="robots" content="max-image-preview:large">
 <link rel="alternate" href="/rudelkonig-hunde-sicherheitsgurt/" hreflang="de">
-<link rel="alternate" href="/en/rudelkonig-dog-seat-belt/" hreflang="en">
 <link rel="dns-prefetch" href="//cdn-reach.hostinger.com">
 
 
@@ -260,8 +259,8 @@ img.post-top-featured[src*="reisetasche-flug"] {
 <li id="menu-item-116" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-116"><a href="/geschenkfinder/">Geschenkfinder</a></li>
 <li id="menu-item-26" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26"><a href="/about-frieda/">Über Frieda</a></li>
 <li id="menu-item-25" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25"><a href="/contact/">Kontakt</a></li>
-<li id="menu-item-90" class="lang-switch lang-de menu-item menu-item-type-custom menu-item-object-custom menu-item-90"><a href="/">DE</a></li>
-<li id="menu-item-89" class="lang-switch lang-en menu-item menu-item-type-custom menu-item-object-custom menu-item-89"><a href="/en/about-frieda-2/">EN</a></li>
+
+
 </ul>		</div>
 	</nav><!-- #site-navigation -->
 	</div><!-- data-section="primary_navigation" -->
@@ -568,68 +567,6 @@ img.post-top-featured[src*="reisetasche-flug"] {
 			<script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/kadence/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-  <script>
-  (function() {
-    function getCookie(n) {
-      var m = document.cookie.match(new RegExp('(?:^|;\\s*)' + n + '=([^;]*)'));
-      return m ? m[1] : null;
-    }
-    function setCookie(n, v, days) {
-      var e = new Date(Date.now() + days * 864e5).toUTCString();
-      document.cookie = n + '=' + v + '; path=/; expires=' + e;
-    }
-    function linkText(a) {
-      var wrap = a.querySelector('.nav-drop-title-wrap');
-      var src = wrap || a;
-      for (var i = 0; i < src.childNodes.length; i++) {
-        if (src.childNodes[i].nodeType === 3 && src.childNodes[i].textContent.trim())
-          return src.childNodes[i].textContent.trim();
-      }
-      return a.textContent.trim();
-    }
-    function setLinkText(a, newTxt) {
-      var wrap = a.querySelector('.nav-drop-title-wrap');
-      var src = wrap || a;
-      for (var i = 0; i < src.childNodes.length; i++) {
-        if (src.childNodes[i].nodeType === 3 && src.childNodes[i].textContent.trim()) {
-          src.childNodes[i].textContent = newTxt; return;
-        }
-      }
-    }
-    var lang = getCookie('by_frieda_lang') || 'de';
-    var enMap = {'/':'/en/home-english/','/about-frieda/':'/en/about-frieda-2/','/contact/':'/en/contact-2/'};
-    var deLabels = {'Über Frieda':'About Frieda','Empfehlungen':'Recommendations','Geschenkfinder':'Find a Present','Kontakt':'Contact'};
-    var enLabels = {};
-    Object.keys(deLabels).forEach(function(k){enLabels[deLabels[k]]=k;});
-    function rewriteLinks() {
-      document.querySelectorAll('.primary-menu a,.main-navigation a,.header-menu-container a,.nav-primary a').forEach(function(a) {
-        var txt = linkText(a);
-        if (txt==='EN'||txt==='DE') return;
-        if (lang==='en') {
-          try{var u=new URL(a.href);if(u.host===location.host&&enMap[u.pathname])a.href=enMap[u.pathname];}catch(e){}
-          if (deLabels[txt]) setLinkText(a, deLabels[txt]);
-        } else {
-          if (enLabels[txt]) setLinkText(a, enLabels[txt]);
-        }
-      });
-      document.querySelectorAll('.site-branding a,a.custom-logo-link,.kadence-site-branding a').forEach(function(a) {
-        try{var u=new URL(a.href);if(u.host===location.host&&u.pathname==='/'&&lang==='en')a.href='/en/home-english/';}catch(e){}
-      });
-    }
-    document.addEventListener('click',function(e){
-      var a=e.target.closest('a'); if(!a) return;
-      var txt=linkText(a);
-      if(txt==='EN'){e.preventDefault();setCookie('by_frieda_lang','en',365);setCookie('pll_language','en',365);window.location.href='/en/home-english/';}
-      else if(txt==='DE'){e.preventDefault();setCookie('by_frieda_lang','de',365);setCookie('pll_language','de',365);window.location.href='/';}
-    });
-    document.querySelectorAll('.primary-menu a,.main-navigation a').forEach(function(a){
-      var txt=linkText(a);
-      if((txt==='EN'&&lang==='en')||(txt==='DE'&&lang==='de'))
-        a.style.cssText+='font-weight:700!important;text-decoration:underline!important;';
-    });
-    rewriteLinks();
-  })();
-  </script>
   <div class="bf-legal-footer"><a href="/wp-content/uploads/2026/06/Rechtliches_byFrieda.pdf" target="_blank" rel="noopener">Impressum &amp; Datenschutz</a></div>	<div id="mobile-drawer" class="popup-drawer popup-drawer-layout-sidepanel popup-drawer-animation-fade popup-drawer-side-right" data-drawer-target-string="#mobile-drawer">
 		<div class="drawer-overlay" data-drawer-target-string="#mobile-drawer"></div>
 		<div class="drawer-inner">
@@ -657,8 +594,8 @@ img.post-top-featured[src*="reisetasche-flug"] {
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-116"><a href="/geschenkfinder/">Geschenkfinder</a></li>
 <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26"><a href="/about-frieda/">Über Frieda</a></li>
 <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25"><a href="/contact/">Kontakt</a></li>
-<li class="lang-switch lang-de menu-item menu-item-type-custom menu-item-object-custom menu-item-90"><a href="/">DE</a></li>
-<li class="lang-switch lang-en menu-item menu-item-type-custom menu-item-object-custom menu-item-89"><a href="/en/about-frieda-2/">EN</a></li>
+
+
 </ul>		</div>
 	</nav><!-- #site-navigation -->
 	</div><!-- data-section="mobile_navigation" -->
