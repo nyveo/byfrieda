@@ -14,6 +14,7 @@
 
   function update() {
     var level = Number(slider.value);
+    slider.style.setProperty('--gf-progress', (level * 50) + '%');
     output.textContent = labels[level];
     slider.setAttribute('aria-valuetext', labels[level]);
     if (!products) return;

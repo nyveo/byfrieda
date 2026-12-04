@@ -1,4 +1,4 @@
-@import url("/wp-content/byfrieda-product-image.css");
+@import url("/wp-content/byfrieda-product-image.css?ver=2");
 
 body.archive.category #archive-container {
   display: grid;

@@ -3,7 +3,7 @@
 <head><meta charset="UTF-8">
 	
 	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-	<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+	<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
 	<!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -11,7 +11,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-NCP2LBB8');</script>
 <!-- End Google Tag Manager -->
-<title>by Frieda – Tried by Frieda. Trusted by you.</title>
+<title>Geschenke für Hunde &amp; Weihnachtsgeschenke | by Frieda</title>
+<meta name="description" content="Entdecke Geschenkideen für Hunde und Welpen: Spielzeug, Zubehör und Weihnachtsgeschenke, von Frieda getestet. Finde das passende Geschenk nach Budget.">
 <meta name="robots" content="max-image-preview:large">
 <link rel="alternate" href="/" hreflang="de">
 <link rel="dns-prefetch" href="//cdn-reach.hostinger.com">
@@ -107,7 +108,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <link rel="stylesheet" id="kadence-rankmath-css" href="/wp-content/themes/kadence/assets/css/rankmath.min.css?ver=1.5.0" media="all">
 <link rel="EditURI" type="application/rsd+xml" title="RSD" href="/xmlrpc.php?rsd">
 <meta name="generator" content="WordPress 7.0.8">
-<link rel="canonical" href="/">
+<link rel="canonical" href="https://byfrieda.com/">
 <link rel="shortlink" href="/">
   <style>
   #wpadminbar { display: none !important; }
@@ -158,33 +159,45 @@ html[lang^="en"] .lang-switch.lang-en a { text-decoration: underline !important;
   padding: 20px 24px 44px;
 }
 .page-id-12 .bf-discovery-grid {
-  columns: 4;
-  column-gap: 16px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
 }
 .page-id-12 .bf-discovery-card {
-  display: inline-block;
+  display: block;
   position: relative;
   width: 100%;
-  margin: 0 0 16px;
+  align-self: start;
   overflow: hidden;
   border-radius: 18px;
   background: #fff;
   color: #20252b;
   text-decoration: none;
-  break-inside: avoid;
   box-shadow: 0 5px 22px rgb(23 31 39 / 8%);
   transition: transform 220ms ease, box-shadow 220ms ease;
+}
+.page-id-12 .bf-discovery-card--frieda {
+  grid-column: span 2;
 }
 .page-id-12 .bf-discovery-card img {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
   transition: transform 300ms ease;
 }
-.page-id-12 .bf-discovery-card[href="/suoxu-geburtstags-bandana-set/"] img {
-  aspect-ratio: 4 / 3;
+.page-id-12 .bf-discovery-card--frieda img {
   object-fit: cover;
+}
+.page-id-12 .bf-discovery-card--featured img {
+  aspect-ratio: 4 / 5;
+}
+.page-id-12 .bf-discovery-card[href="/suoxu-geburtstags-bandana-set/"] img {
   object-position: center 64%;
+}
+.page-id-12 .bf-discovery-card[href="/lionto-hundebox-welpen/"] img {
+  object-position: center 30%;
 }
 .page-id-12 .bf-discovery-card:hover img,
 .page-id-12 .bf-discovery-card:focus-visible img {
@@ -216,15 +229,12 @@ html[lang^="en"] .lang-switch.lang-en a { text-decoration: underline !important;
   outline: 3px solid #6c8493;
   outline-offset: 3px;
 }
-@media (max-width: 1000px) {
-  .page-id-12 .bf-discovery-grid { columns: 3; }
-}
 @media (max-width: 650px) {
   .page-id-12 .bf-discovery { padding: 14px 14px 30px; }
-  .page-id-12 .bf-discovery-grid { columns: 2; column-gap: 10px; }
-  .page-id-12 .bf-discovery-card { margin-bottom: 10px; border-radius: 14px; }
+  .page-id-12 .bf-discovery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .page-id-12 .bf-discovery-card { border-radius: 14px; }
   .page-id-12 .bf-discovery-copy { padding: 10px 11px 12px; }
-  .page-id-12 .bf-discovery-card h2 { font-size: 0.95rem; }
+  .page-id-12 .bf-discovery-card h2 { font-size: 0.85rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .page-id-12 .bf-discovery-card img,
@@ -546,8 +556,8 @@ img.post-top-featured[src*="reisetasche-flug"] {
 /*# sourceURL=core-block-supports-inline-css */
 </style>
 
-<link rel="stylesheet" href="/wp-content/byfrieda-giftfinder.css">
-<script src="/wp-content/byfrieda-giftfinder.js" defer></script>
+<link rel="stylesheet" href="/wp-content/byfrieda-giftfinder.css?ver=2">
+<script src="/wp-content/byfrieda-giftfinder.js?ver=2" defer></script>
 </head>
 
 <body class="home wp-singular page-template-default page page-id-12 wp-custom-logo wp-embed-responsive wp-theme-kadence footer-on-bottom hide-focus-outline link-style-standard content-title-style-above content-width-normal content-style-boxed content-vertical-padding-show non-transparent-header mobile-non-transparent-header">
@@ -656,6 +666,7 @@ img.post-top-featured[src*="reisetasche-flug"] {
 <section class="bf-home-intro" aria-labelledby="bf-home-title">
   <h1 id="bf-home-title">Jedes Produkt wurde sorgfältig<br>von Frieda getestet.</h1>
   <p>Frieda ist ein Goldendoodle-Mini aus Düsseldorf. Was du hier findest, wurde nicht durch Werbung vermarktet, sondern von ihr getestet, abgelehnt, oder für gut befunden.<br>Keine Empfehlung ohne echte Meinung.</p>
+  <p>Ob Weihnachtsgeschenk oder Geburtstagsgeschenk für Hunde: Entdecke Spielzeug und Zubehör für Hunde und Welpen und finde mit dem Geschenkfinder Ideen für dein Budget.</p>
   <a class="bf-home-intro-link" href="/about-frieda">Über Frieda →</a>
 </section>
 
@@ -670,61 +681,65 @@ img.post-top-featured[src*="reisetasche-flug"] {
     <label class="gf-puppy"><input id="gf-puppy" type="checkbox"> Für Welpen unter 6 Monaten</label>
     <p class="gf-note">Die Preisgruppen dienen nur zur Orientierung. Bitte prüfe den aktuellen Preis beim Anbieter. Produkte ohne passende Preis- oder Welpenzuordnung erscheinen nur ohne den jeweiligen Filter.</p>
     <p class="gf-status" id="gf-status" role="status">Geschenkideen werden geladen …</p>
-    <a class="gf-reset" href="/">Alle Produkte anzeigen</a>
   </div>
+  <div class="gf-actions"><a class="gf-reset" href="/">Alle Produkte anzeigen</a></div>
 </section>
 
 <section class="bf-discovery" aria-label="Friedas Produktempfehlungen">
   <div class="bf-discovery-grid">
-    <a class="bf-discovery-card" href="/coomazy-schleckmatte/">
-      <img src="/wp-content/uploads/2026/06/schleckmatte-768x1365.jpg" alt="Frieda nutzt die Coomazy-Schleckmatte" fetchpriority="high" decoding="async">
+    <a class="bf-discovery-card bf-discovery-card--frieda bf-discovery-card--featured" href="/next-weihnachtspullover-mit-hunde-motiv-matching-family-set/">
+      <img src="/wp-content/uploads/2026/06/Weihnachtskarte_2025_vF-768x1005.jpeg" alt="Frieda und Christian im weihnachtlichen Matching-Look" fetchpriority="high" decoding="async">
+      <span class="bf-discovery-copy"><h2>Next Weihnachtspullover – Matching Set für Mensch &amp; Hund</h2></span>
+    </a>
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/lionto-hundebox-welpen/">
+      <img src="/wp-content/uploads/2026/06/frieda-in-der-box.jpeg" alt="Frieda in ihrer faltbaren lionto Hundebox" loading="lazy" decoding="async">
+      <span class="bf-discovery-copy"><h2>lionto Faltbare Hundebox</h2></span>
+    </a>
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/coomazy-schleckmatte/">
+      <img src="/wp-content/uploads/2026/06/schleckmatte-768x1365.jpg" alt="Frieda nutzt die Coomazy-Schleckmatte" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Coomazy Schleckmatte</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/dokas-huhnerbrust-snack-100-huhn-glutenfrei-perfekt-furs-training/">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/dokas-huhnerbrust-snack-100-huhn-glutenfrei-perfekt-furs-training/">
       <img src="/wp-content/uploads/2026/06/frieda-closeup.jpeg" alt="Frieda, bereit für ihren DOKAS Hühnerbrust-Snack" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>DOKAS Hühnerbrust-Snack</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/suoxu-geburtstags-bandana-set/">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/suoxu-geburtstags-bandana-set/">
       <img src="/wp-content/uploads/2026/06/Frieda-birthday-edited-scaled.jpeg" alt="Frieda mit Geburtstags-Bandana" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>SUOXU Geburtstags-Bandana</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/lionto-hundebox-welpen/">
-      <img src="/wp-content/uploads/2026/06/frieda-in-der-box.jpeg" alt="Frieda in ihrer lionto Hundebox" loading="lazy" decoding="async">
-      <span class="bf-discovery-copy"><h2>lionto Hundebox</h2></span>
-    </a>
-    <a class="bf-discovery-card" href="/wahre-tierliebe-fluffy-wolke-hundebett/">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/wahre-tierliebe-fluffy-wolke-hundebett/">
       <img src="/wp-content/uploads/2026/06/image5-768x1365.jpeg" alt="Frieda entspannt im Fluffy-Wolke-Hundebett" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Fluffy Wolke Hundebett</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/rabbitgoo-hundegeschirr/">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/rabbitgoo-hundegeschirr/">
       <img src="/wp-content/uploads/2026/06/rabbitgoo-Hundegeschirr-768x1024.jpeg" alt="Frieda trägt ihr rabbitgoo Hundegeschirr" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>rabbitgoo Hundegeschirr</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/heiniger-saphir-die-profi-schermaschine-fuer-pudel-pudelmixe/">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/heiniger-saphir-die-profi-schermaschine-fuer-pudel-pudelmixe/">
       <img src="/wp-content/uploads/2026/06/rasierer-768x1365.jpg" alt="Frieda beim Friseurtermin mit der Heiniger Saphir" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Heiniger Saphir Schermaschine</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/rudelkonig-hunde-sicherheitsgurt/">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/rudelkonig-hunde-sicherheitsgurt/">
       <img src="/wp-content/uploads/2026/06/Rudelkonig-Sicherheitsgurt-768x1024.jpeg" alt="Frieda sicher angeschnallt mit dem Rudelkönig Sicherheitsgurt" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Rudelkönig Sicherheitsgurt</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/briliantwerk-schnuffeldecke-10-verstecke-3-schwierigkeitsstufen/">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/briliantwerk-schnuffeldecke-10-verstecke-3-schwierigkeitsstufen/">
       <img src="/wp-content/uploads/2026/06/schnuffelteppich-768x432.jpg" alt="Frieda erschnüffelt Leckerlis auf der Briliantwerk-Schnüffeldecke" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Briliantwerk Schnüffeldecke</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/fonpoo-seilspielzeug-set-6-baumwollseile-fur-kleine-mittelgrose-hunde/">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/fonpoo-seilspielzeug-set-6-baumwollseile-fur-kleine-mittelgrose-hunde/">
       <img src="/wp-content/uploads/2026/06/seile-1024x531.jpg" alt="Frieda entspannt neben ihrem Mapille Seilspielzeug" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Mapille Seilspielzeug</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/glueckstier-hundeshampoo/">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/glueckstier-hundeshampoo/">
       <img src="/wp-content/uploads/2026/06/shampoo-768x1024.png" alt="Frieda bei der Fellpflege mit Glückstier Hundeshampoo" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Glückstier Hundeshampoo</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/haustier-transporttasche-kabine/">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/haustier-transporttasche-kabine/">
       <img src="/wp-content/uploads/2026/06/frieda-am-flughafen.jpeg" alt="Frieda reist in ihrer Transporttasche" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Transporttasche für die Kabine</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/petsfit-premium-falt-rucksack/">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/petsfit-premium-falt-rucksack/">
       <img src="/wp-content/uploads/2026/06/wanderrucksack_cropped-768x615.jpg" alt="Frieda unterwegs im Petsfit Hunderucksack" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Petsfit Falt-Rucksack</h2></span>
     </a>
@@ -736,8 +751,8 @@ img.post-top-featured[src*="reisetasche-flug"] {
       <img src="/wp-content/uploads/2026/06/71Jk6Ogad6L._AC_SL1500_-768x378.jpg" alt="Amazon Basics Kotbeutel – Mit Spender und Leinen-Clip" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Amazon Basics Kotbeutel – Mit Spender und Leinen-Clip</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/anny-x-fun-brustgeschirr-ergonomisch-rueckenschonend-groesse-xs/">
-      <img src="/wp-content/uploads/2026/06/annyx-geschirr-768x1024.jpeg" alt="anny-x Fun Brustgeschirr – Ergonomisch &amp; rückenschonend (Größe XS)" loading="lazy" decoding="async">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/anny-x-fun-brustgeschirr-ergonomisch-rueckenschonend-groesse-xs/">
+      <img src="/wp-content/uploads/2026/06/annyx-geschirr-768x1024.jpeg" alt="Frieda trägt das anny-x Fun Brustgeschirr" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>anny-x Fun Brustgeschirr – Ergonomisch &amp; rückenschonend (Größe XS)</h2></span>
     </a>
     <a class="bf-discovery-card" href="/candure-krallenschere-mit-sicherheitsstopp/">
@@ -772,16 +787,12 @@ img.post-top-featured[src*="reisetasche-flug"] {
       <img src="/wp-content/uploads/2026/06/61cWKjJt1uL._SL1500_-768x768.jpg" alt="Moki Bear Soft Brush – Pudel &amp; Locken" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Moki Bear Soft Brush – Pudel &amp; Locken</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/next-weihnachtspullover-mit-hunde-motiv-matching-family-set/">
-      <img src="/wp-content/uploads/2026/06/Weihnachtskarte_2025_vF-768x1005.jpeg" alt="Next Weihnachtspullover – Matching Set für Mensch &amp; Hund" loading="lazy" decoding="async">
-      <span class="bf-discovery-copy"><h2>Next Weihnachtspullover – Matching Set für Mensch &amp; Hund</h2></span>
-    </a>
     <a class="bf-discovery-card" href="/nordic-pure-bachblueten-tropfen/">
       <img src="/wp-content/uploads/2026/06/bachblueten-768x754.jpg" alt="Nordic Pure Bachblüten Tropfen – Ruhe für den Silvesterabend" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Nordic Pure Bachblüten Tropfen – Ruhe für den Silvesterabend</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/personalisiertes-halstuch-fur-hunde-light-pink/">
-      <img src="/wp-content/uploads/2026/06/tuch_frieda-768x1024.jpeg" alt="Personalisiertes Halstuch für Hunde – Light Pink" loading="lazy" decoding="async">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/personalisiertes-halstuch-fur-hunde-light-pink/">
+      <img src="/wp-content/uploads/2026/06/tuch_frieda-768x1024.jpeg" alt="Frieda mit personalisiertem Halstuch in Rosa" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Personalisiertes Halstuch für Hunde – Light Pink</h2></span>
     </a>
     <a class="bf-discovery-card" href="/pet-room-jogging-leine-hands-free/">
@@ -808,20 +819,20 @@ img.post-top-featured[src*="reisetasche-flug"] {
       <img src="/wp-content/uploads/2026/06/71LUlWXFDML._AC_SL1500_-768x555.jpg" alt="Toozey Schleppleine" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Toozey Schleppleine</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/trixie-poker-box-2/">
-      <img src="/wp-content/uploads/2026/06/Trixie-Poker-Box-2-768x1665.png" alt="Trixie Poker Box 2 – Intelligenzspiel für Fortgeschrittene" loading="lazy" decoding="async">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/trixie-poker-box-2/">
+      <img src="/wp-content/uploads/2026/06/Trixie-Poker-Box-2-768x1665.png" alt="Frieda spielt mit der Trixie Poker Box 2" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Trixie Poker Box 2 – Intelligenzspiel für Fortgeschrittene</h2></span>
     </a>
     <a class="bf-discovery-card" href="/vivaglory-hundeschwimmweste/">
       <img src="/wp-content/uploads/2026/06/81J8AU1ggplusL._AC_SL1500_-768x641.jpg" alt="VIVAGLORY Hundeschwimmweste" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>VIVAGLORY Hundeschwimmweste</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/wahre-tierliebe-fluffy-cloud-hundekissen/">
-      <img src="/wp-content/uploads/2026/06/image5-768x1365.jpeg" alt="Wahre Tierliebe Fluffy Cloud Hundekissen" loading="lazy" decoding="async">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/wahre-tierliebe-fluffy-cloud-hundekissen/">
+      <img src="/wp-content/uploads/2026/06/image5-768x1365.jpeg" alt="Frieda entspannt auf dem Fluffy Cloud Hundekissen" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>Wahre Tierliebe Fluffy Cloud Hundekissen</h2></span>
     </a>
-    <a class="bf-discovery-card" href="/william-walker-halsband-sky-leder-in-hellblau/">
-      <img src="/wp-content/uploads/2026/06/william_walker_leine-768x1024.jpg" alt="William Walker Sky Set – Leder-Halsband &amp; Leine in Hellblau" loading="lazy" decoding="async">
+    <a class="bf-discovery-card bf-discovery-card--frieda" href="/william-walker-halsband-sky-leder-in-hellblau/">
+      <img src="/wp-content/uploads/2026/06/william_walker_leine-768x1024.jpg" alt="Frieda mit dem hellblauen William Walker Sky Set" loading="lazy" decoding="async">
       <span class="bf-discovery-copy"><h2>William Walker Sky Set – Leder-Halsband &amp; Leine in Hellblau</h2></span>
     </a>
   </div>
@@ -858,7 +869,6 @@ img.post-top-featured[src*="reisetasche-flug"] {
 <section class="bf-giftfinder-cta" aria-labelledby="bf-giftfinder-title">
   <div>
     <h2 id="bf-giftfinder-title">Auf der Suche nach einem Geschenk für Hundebesitzer?</h2>
-    <p>Nutze unseren Geschenkfinder und entdecke die passende Geschenkidee.</p>
   </div>
   <a class="bf-giftfinder-button" href="/geschenkfinder/">Geschenkfinder starten <span aria-hidden="true">→</span></a>
 </section>

@@ -1,10 +1,13 @@
-.bf-instagram {
-  margin: 56px auto 16px;
+.page-id-14 .entry-content-wrap {
+  padding-top: 16px;
 }
 
-.bf-instagram h2 {
-  margin: 0 0 20px;
-  text-align: center;
+.bf-about-intro > :last-child {
+  margin-bottom: 0;
+}
+
+.bf-instagram {
+  margin: 24px auto 16px;
 }
 
 .bf-instagram-grid {

@@ -100,3 +100,46 @@ body.single .single-entry .entry-content :is(
   outline: 3px solid #7d927e;
   outline-offset: 3px;
 }
+
+body.single .entry-related {
+  margin-top: 40px;
+  border-radius: 24px;
+  background: #f5f3ee;
+}
+
+body.single .entry-related-inner-content {
+  padding: clamp(24px, 4vw, 48px);
+}
+
+body.single .entry-related-title {
+  color: #20252b;
+}
+
+body.single .entry-related-carousel .loop-entry {
+  overflow: hidden;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgb(23 31 39 / 8%);
+}
+
+body.single .entry-related-carousel .splide__arrow {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: #1a1a1a;
+  color: #fff;
+  opacity: 0.9;
+}
+
+body.single .entry-related-carousel .splide__arrow:hover,
+body.single .entry-related-carousel .splide__arrow:focus {
+  background: #1a1a1a;
+  color: #fff;
+  opacity: 1;
+}
+
+body.single .entry-related-carousel .splide__arrow:focus-visible {
+  outline: 3px solid #7d927e;
+  outline-offset: 3px;
+}
