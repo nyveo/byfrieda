@@ -493,16 +493,21 @@ html[lang^="en"] .lang-switch.lang-en a { text-decoration: underline !important;
 }
 
 /* Produkte: Amazon Button direkt unter Bild */
-.single-post .entry-content-wrap,
-.single .entry-content-wrap {
+.single-post .entry-content,
+.single .entry-content {
   display: flex;
   flex-direction: column;
 }
 
-.single-post .entry-content-wrap .wp-block-buttons,
-.single .entry-content-wrap .wp-block-buttons {
+.single-post .entry-content .wp-block-buttons,
+.single .entry-content .wp-block-buttons {
   order: -1;
   margin-bottom: 20px;
+}
+
+.single-post .entry-content p,
+.single .entry-content p {
+  margin: 0;
 }
 
 /* Produkte: "Auf Amazon ansehen" Button immer schwarz */
