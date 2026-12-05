@@ -35,7 +35,7 @@
     if (products || loading) return;
     controls.forEach(function (button) { button.disabled = true; });
     status.textContent = 'Geschenkideen werden geladen …';
-    loading = fetch('/recommendations.json?ver=4')
+    loading = fetch('/recommendations.json?ver=5')
       .then(function (response) {
         if (!response.ok) throw new Error('HTTP ' + response.status);
         return response.json();
