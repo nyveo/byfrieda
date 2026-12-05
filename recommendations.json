@@ -234,6 +234,22 @@
     "adultSuitable": true
   },
   {
+    "id": 44,
+    "link": "https://byfrieda.com/kong-classic/",
+    "title": {
+      "rendered": "KONG Classic – Der unverwüstliche Klassiker"
+    },
+    "categories": [
+      12,
+      47
+    ],
+    "image": "/wp-content/uploads/2026/06/kong-classic.jpg",
+    "priceBand": "10-20",
+    "priceCheckedAt": "2026-12-05",
+    "puppySuitable": true,
+    "adultSuitable": true
+  },
+  {
     "id": 214,
     "link": "https://byfrieda.com/lionto-hundebox-welpen/",
     "title": {
