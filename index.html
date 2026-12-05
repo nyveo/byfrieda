@@ -502,12 +502,19 @@ html[lang^="en"] .lang-switch.lang-en a { text-decoration: underline !important;
 .single-post .entry-content .wp-block-buttons,
 .single .entry-content .wp-block-buttons {
   order: -1;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
+  margin-top: 0 !important;
 }
 
 .single-post .entry-content p,
 .single .entry-content p {
   margin: 0;
+  padding: 0;
+}
+
+.single-post .entry-content p:first-of-type,
+.single .entry-content p:first-of-type {
+  margin-top: 20px;
 }
 
 /* Produkte: "Auf Amazon ansehen" Button immer schwarz */
