@@ -234,27 +234,6 @@
     "adultSuitable": true
   },
   {
-    "id": 206,
-    "priceBand": "unter-10",
-    "puppySuitable": true,
-    "adultSuitable": true
-  },
-  {
-    "id": TEMP,
-    "link": "https://byfrieda.com/kong-classic/",
-    "title": {
-      "rendered": "KONG Classic – Der unverwüstliche Klassiker"
-    },
-    "categories": [
-      12,
-      47
-    ],
-    "image": "/wp-content/uploads/2026/06/616UIXeYlbL._AC_SL1500_-768x1186.jpg",
-    "priceBand": "10-20",
-    "puppySuitable": true,
-    "adultSuitable": true
-  },
-  {
     "id": 214,
     "link": "https://byfrieda.com/lionto-hundebox-welpen/",
     "title": {
