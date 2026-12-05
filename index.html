@@ -492,6 +492,19 @@ html[lang^="en"] .lang-switch.lang-en a { text-decoration: underline !important;
   font-size: 30px !important;
 }
 
+/* Produkte: Amazon Button direkt unter Bild */
+.single-post .entry-content-wrap,
+.single .entry-content-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.single-post .entry-content-wrap .wp-block-buttons,
+.single .entry-content-wrap .wp-block-buttons {
+  order: -1;
+  margin-bottom: 20px;
+}
+
 /* Produkte: "Auf Amazon ansehen" Button immer schwarz */
 .single-post .wp-block-button__link,
 .single .wp-block-button__link {
