@@ -20,9 +20,9 @@
     cards.forEach(function (card) {
       var product = products.get(card.pathname);
       var priceMatches = level === 3 ||
-        (level === 0 && product.priceBand === 'unter-10') ||
-        (level === 1 && (product.priceBand === 'unter-10' || product.priceBand === 'unter-20')) ||
-        (level === 2 && (product.priceBand === 'unter-10' || product.priceBand === 'unter-20' || product.priceBand === 'unter-30'));
+        (level === 0 && product.priceBand === 'unter-20') ||
+        (level === 1 && product.priceBand === '20-50') ||
+        (level === 2 && product.priceBand === 'ueber-50');
       var ageMatches = selectedAges.size === 0 ||
         (selectedAges.has('puppy') && product.puppySuitable === true);
       card.hidden = !priceMatches || !ageMatches;
@@ -45,7 +45,7 @@
         var byPath = new Map();
         data.forEach(function (product) {
           if (!product.link ||
-              ![null, 'unter-10', 'unter-20', 'unter-30', 'ueber-30'].includes(product.priceBand) ||
+              ![null, 'unter-20', '20-50', 'ueber-50'].includes(product.priceBand) ||
               ![null, true, false].includes(product.puppySuitable) ||
               ![null, true, false].includes(product.adultSuitable)) {
             throw new Error('Ungültige Produktzuordnung');
