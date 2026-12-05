@@ -250,7 +250,7 @@
       47
     ],
     "image": "/wp-content/uploads/2026/06/616UIXeYlbL._AC_SL1500_-768x1186.jpg",
-    "priceBand": null,
+    "priceBand": "10-20",
     "puppySuitable": true,
     "adultSuitable": true
   },
@@ -313,7 +313,7 @@
       45
     ],
     "image": "/wp-content/uploads/2026/06/Weihnachtskarte_2025_vF-768x1005.jpeg",
-    "priceBand": null,
+    "priceBand": "10-20",
     "puppySuitable": true,
     "adultSuitable": true
   },
@@ -344,7 +344,7 @@
       45
     ],
     "image": "/wp-content/uploads/2026/06/tuch_frieda-768x1024.jpeg",
-    "priceBand": null,
+    "priceBand": "10-20",
     "puppySuitable": true,
     "adultSuitable": true
   },
@@ -580,7 +580,7 @@
       35
     ],
     "image": "/wp-content/uploads/2026/06/william_walker_leine-768x1024.jpg",
-    "priceBand": null,
+    "priceBand": "10-20",
     "puppySuitable": false,
     "adultSuitable": true
   }
