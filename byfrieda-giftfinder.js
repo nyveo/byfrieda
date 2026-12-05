@@ -21,8 +21,20 @@
       var product = products.get(card.pathname);
       var priceMatches = level === 3 ||
         (level === 0 && product.priceBand === 'unter-10') ||
-        (level === 1 && (product.priceBand === 'unter-10' || product.priceBand === '10-20')) ||
-        (level === 2 && (product.priceBand === 'unter-10' || product.priceBand === '10-20' || product.priceBand === '20-30'));
+        (level === 1 && product.priceBand === '10-20') ||
+        (level === 2 && product.priceBand === '20-30');
+      var priceMatches = level === 3 ||
+        (level === 0 && product.priceBand === 'unter-10') ||
+        (level === 1 && product.priceBand === '10-20') ||
+        (level === 2 && product.priceBand === '20-30');
+      var priceMatches = level === 3 ||
+        (level === 0 && product.priceBand === 'unter-10') ||
+        (level === 1 && product.priceBand === '10-20') ||
+        (level === 2 && product.priceBand === '20-30');
+      var priceMatches = level === 3 ||
+        (level === 0 && product.priceBand === 'unter-10') ||
+        (level === 1 && product.priceBand === '10-20') ||
+        (level === 2 && product.priceBand === '20-30');
       var ageMatches = selectedAges.size === 0 ||
         (selectedAges.has('puppy') && product.puppySuitable === true);
       card.hidden = !priceMatches || !ageMatches;
