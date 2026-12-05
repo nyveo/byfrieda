@@ -220,6 +220,11 @@ img.post-top-featured[src*="reisetasche-flug"] {
 </style>
     <link rel="stylesheet" id="byfrieda-category-article-css" href="/wp-content/byfrieda-category-article.css?ver=2">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+.post-thumbnail-inner { position: relative; }
+.post-thumbnail-inner::after { content: "Bei Amazon sehen"; position: absolute; bottom: 12px; right: 12px; background-color: #000; color: #fff; padding: 8px 16px; border-radius: 4px; font-size: 14px; font-weight: 600; cursor: pointer; opacity: 0; transition: opacity 0.3s ease; z-index: 10; }
+.post-thumbnail-inner:hover::after { opacity: 1; }
+</style>
 </head>
 
 <body class="wp-singular post-template-default single single-post postid-250 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-kadence footer-on-bottom hide-focus-outline link-style-standard content-title-style-normal content-width-narrow content-style-boxed content-vertical-padding-show non-transparent-header mobile-non-transparent-header">
