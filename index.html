@@ -232,11 +232,36 @@ html[lang^="en"] .lang-switch.lang-en a { text-decoration: underline !important;
   outline-offset: 3px;
 }
 @media (max-width: 650px) {
-  .page-id-12 .bf-discovery { padding: 14px 14px 30px; }
-  .page-id-12 .bf-discovery-grid { columns: 3; column-gap: 8px; }
-  .page-id-12 .bf-discovery-card { margin-bottom: 8px; border-radius: 12px; width: calc(33.333% - 6px); }
-  .page-id-12 .bf-discovery-copy { padding: 8px 9px 10px; }
-  .page-id-12 .bf-discovery-card h2 { font-size: 0.7rem; }
+  .page-id-12 .bf-discovery { padding: 10px 8px 30px; }
+  .page-id-12 .bf-discovery-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 8px !important;
+    columns: unset !important;
+    column-gap: unset !important;
+    font-size: 0;
+  }
+  .page-id-12 .bf-discovery-card {
+    margin: 0 !important;
+    margin-bottom: 0 !important;
+    border-radius: 10px;
+    width: 100% !important;
+    display: flex;
+    flex-direction: column;
+  }
+  .page-id-12 .bf-discovery-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+  }
+  .page-id-12 .bf-discovery-copy {
+    padding: 6px 8px 8px;
+    min-height: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+  .page-id-12 .bf-discovery-card h2 { font-size: 0.65rem; line-height: 1.1; }
 }
 @media (prefers-reduced-motion: reduce) {
   .page-id-12 .bf-discovery-card img,
