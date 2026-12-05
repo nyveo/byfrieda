@@ -26,7 +26,7 @@
       41
     ],
     "image": "/wp-content/uploads/2026/06/71Jk6Ogad6L._AC_SL1500_-768x378.jpg",
-    "priceBand": "20-30",
+    "priceBand": "unter-10",
     "priceCheckedAt": "2026-12-04",
     "puppySuitable": true,
     "adultSuitable": true
@@ -87,7 +87,7 @@
       47
     ],
     "image": "/wp-content/uploads/2026/06/schleckmatte-768x1365.jpg",
-    "priceBand": "10-20",
+    "priceBand": "unter-10",
     "priceCheckedAt": "2026-12-04",
     "puppySuitable": true,
     "adultSuitable": true
@@ -309,7 +309,7 @@
     ],
     "image": "/wp-content/uploads/2026/06/Weihnachtskarte_2025_vF-768x1005.jpeg",
     "priceBand": "10-20",
-    "puppySuitable": true,
+    "puppySuitable": false,
     "adultSuitable": true
   },
   {
@@ -482,7 +482,7 @@
       45
     ],
     "image": "/wp-content/uploads/2026/06/Frieda-birthday-1-768x1024.jpeg",
-    "priceBand": "10-20",
+    "priceBand": "unter-10",
     "priceCheckedAt": "2026-12-04",
     "puppySuitable": true,
     "adultSuitable": true
